@@ -1,0 +1,29 @@
+## Want to start contributing? First you need to install everything.
+
+## Windows
+### Ruby
+* Just download [this ](http://rubyinstaller.org/)and run it
+
+### Git Bash
+* Just download [this](https://git-scm.com/downloads) and run it.
+
+### The Repo!
+* Create a github account or login [here](https://github.com/login).
+* Go [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/tree/testing)
+* Click the fork button at the top right
+* Open git bash and type ``` git clone https://github.com/[YOUR USERNAME]/cc-woodroffehs.github.io  ```
+* Navigate into the repo by typing ``` cd cc-woodroffehs.github.io  ```
+* Run jekyll by typing ``` jekyll serve ```
+
+### Open your browser and visit localhost:8000 to view your local version of the site.
+* Now start coding!
+
+## Made some changes that you want to push?
+* Kill your jekyll server by going to the window that has it open and pressing "CTRL + C"
+* Delete the _site folder
+* Type "git add -A"
+* Type 'git commit -m "some update message"'
+* Type 'git push'
+* Now go back [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/tree/testing)
+* Under the colorful bar click New Pull request and make a meaningful description of what you did and create a pull request!
+* In some time, an editor will review your pr and deny, merge, or comment on it..
