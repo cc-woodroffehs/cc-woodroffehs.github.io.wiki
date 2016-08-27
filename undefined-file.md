@@ -1,0 +1,2 @@
+## The undefined file at "/undefined"
+The undefined file is a work around on the javascript twitter fetcher when no image can be grabbed from a tweet (a text-only tweet) rather than throwing an error, the undefined file is a replacement wdhs logo png that is displayed instead of an image.
