@@ -15,7 +15,7 @@
 * Navigate into the repo by typing ``` cd cc-woodroffehs.github.io  ```
 * Run jekyll by typing ``` jekyll serve ```
 
-### Open your browser and visit localhost:8000 to view your local version of the site.
+### Open your browser and visit localhost:4000 to view your local version of the site.
 * Now start coding!
 
 ## Made some changes that you want to push?
