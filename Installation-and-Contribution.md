@@ -11,7 +11,7 @@
 * Create a github account or login [here](https://github.com/login).
 * Go [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/tree/testing)
 * Click the fork button at the top right
-* Open git bash and type \(replacing [YOUR USERNAME] with your username\)``` git clone https://github.com/[YOUR USERNAME]/cc-woodroffehs.github.io  ```
+* Open git bash and type \(replacing [YOUR USERNAME] with your username\) ``` git clone https://github.com/[YOUR USERNAME]/cc-woodroffehs.github.io  ```
 * Navigate into the repo by typing ``` cd cc-woodroffehs.github.io  ```
 * Run jekyll by typing ``` jekyll serve ```
 
