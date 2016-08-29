@@ -1,4 +1,5 @@
 ## Adding or Removing Teachers from Teachers list found on "/resources/teachers.html"
+![http://i.imgur.com/AtmSJB5.png](http://i.imgur.com/AtmSJB5.png)
 The teachers list is created from jekyll.
 
 ### To Add a Teacher
