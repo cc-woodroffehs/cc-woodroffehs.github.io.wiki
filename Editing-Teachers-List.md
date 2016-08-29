@@ -3,7 +3,7 @@
 The teachers list is created from jekyll.
 
 ### To Add a Teacher
-* Edit "/_data/teacherList2.yml"
+* Edit "/_data/teacherList2.yml" (this file stores the list of teachers)
 * Use the format below
 
 ```
