@@ -4,7 +4,9 @@ More documentation of materializeCSS can be found [here](http://materializecss.c
 ## Some elements that we use
 ### Cards
 ![http://i.imgur.com/wgKfmYM.png](http://i.imgur.com/wgKfmYM.png)
+
 (We use the most basic variant of cards but their are more on the official documentation of MaterializeCSS)
+
 ```
 <div class="card orange darken-1">
   <div class="card-content">
