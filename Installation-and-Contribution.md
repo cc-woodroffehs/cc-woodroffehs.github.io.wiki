@@ -7,11 +7,21 @@
 ### Git Bash
 * Just download [this](https://git-scm.com/downloads) and run it.
 
+## Mac (OS X)
+* Open terminal and run
+
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew install git
+gem install jekyll
+
+```
+
 ### The Repo!
 * Create a github account or login [here](https://github.com/login).
 * Go [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/tree/testing)
 * Click the fork button at the top right
-* Open git bash and type \(replacing [YOUR USERNAME] with your username\) ``` git clone https://github.com/[YOUR USERNAME]/cc-woodroffehs.github.io  ```
+* Open git bash on Windows or terminal on Mac and Linux and type \(replacing [YOUR USERNAME] with your username\) ``` git clone https://github.com/[YOUR USERNAME]/cc-woodroffehs.github.io  ```
 * Navigate into the repo by typing ``` cd cc-woodroffehs.github.io  ```
 * Run jekyll by typing ``` jekyll serve ```
 
@@ -27,3 +37,4 @@
 * Now go back [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/tree/testing)
 * Under the colorful bar click New Pull request and make a meaningful description of what you did and create a pull request!
 * In some time, an editor will review your pr and deny, merge, or comment on it..
+
