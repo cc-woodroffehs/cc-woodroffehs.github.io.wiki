@@ -28,6 +28,9 @@ gem install jekyll
 * Now start coding!
 
 ## Made some changes that you want to push?
+(We are switching from directly pushing to master to using PR since the team is growing)
+
+(Currently Mrs. O'Connor, Graham Littlewood, and Jason Le are the only people allowed to merge a PR)
 * Kill your jekyll server by going to the window that has it open and pressing "CTRL + C"
 * Delete the _site folder
 * Type "git add -A"
