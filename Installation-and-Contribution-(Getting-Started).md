@@ -35,9 +35,9 @@ gem install jekyll
 (Currently Mrs. O'Connor, Graham Littlewood, and Jason Le are the only people allowed to merge a PR)
 * Kill your jekyll server by going to the window that has it open and pressing "CTRL + C"
 * Delete the _site folder
-* Type "git add -A"
-* Type 'git commit -m "some update message"'
-* Type 'git push'
+* Type ```git add -A```
+* Type ```git commit -m "some update message"```
+* Type ```git push```
 * Now go back [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/tree/testing)
 * Under the colorful bar click New Pull request and make a meaningful description of what you did and create a pull request!
 * In some time, an editor will review your pr and deny, merge, or comment on it..
