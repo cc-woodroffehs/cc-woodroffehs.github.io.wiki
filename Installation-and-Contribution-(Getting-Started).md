@@ -7,6 +7,8 @@
 ### Git Bash
 * Just download [this](https://git-scm.com/downloads) and run it.
 
+* Open git bash, type "gem install jekyll"
+
 ## Mac (OS X)
 * Open terminal and run
 
